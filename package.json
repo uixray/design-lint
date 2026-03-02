@@ -1,0 +1,32 @@
+{
+  "name": "design-lint",
+  "version": "1.0.0",
+  "description": "Modular design file auditor for Figma",
+  "author": "UIXRay",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/UIXRay/design-lint.git"
+  },
+  "keywords": [
+    "figma",
+    "plugin",
+    "design-lint",
+    "typography",
+    "colors",
+    "audit",
+    "design-system"
+  ],
+  "scripts": {
+    "build": "node esbuild.config.mjs",
+    "watch": "node esbuild.config.mjs --watch"
+  },
+  "devDependencies": {
+    "@figma/plugin-typings": "^1.100.0",
+    "esbuild": "^0.21.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "preact": "^10.22.0"
+  }
+}
